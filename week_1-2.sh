@@ -1,0 +1,76 @@
+
+
+File Permissions, Process Commands and Shell Scripting
+Tasks:
+1. Inspect and change file permissions and ownership using ls -l, chmod (symbolic and octal), chown and umask, and explain the effect on read, write and execute access.
+
+2. Monitor and control processes using ps, top, kill, jobs, bg and fg, and write a shell script that uses variables, conditions and loops to automate a file-management task.
+
+-------------------------------------------------------------------------------------------------------------------
+
+# Create a directory for the practical session
+cd ~
+mkdir -p OSLab/Session02
+cd OSLab/Session02
+
+# Miscellaneous commands
+date
+cal
+who
+whoami
+echo "Welcome to Operating Systems Lab"
+clear
+history
+
+# Create sample files
+echo -e "Welcome to Linux\nOperating Systems Lab\nLearning Linux Commands" > file1.txt
+
+echo -e "Mango\nApple\nOrange\nBanana\nApple" > fruits.txt
+
+echo -e "Ravi CSE\nPriya AIML\nRahul CSE\nAnjali ECE\nKiran AIML" > students.txt
+
+# Word count
+wc file1.txt
+wc -l file1.txt
+wc -w file1.txt
+wc -c file1.txt
+
+# Sorting
+sort fruits.txt
+sort -r fruits.txt
+sort -u fruits.txt
+
+# Searching patterns
+grep "CSE" students.txt
+grep -n "CSE" students.txt
+grep -c "CSE" students.txt
+grep -v "CSE" students.txt
+
+# Searching files and directories
+find . -name "*.txt"
+find . -type f
+find . -type d
+
+# Output redirection
+date > output.txt
+whoami >> output.txt
+pwd >> output.txt
+cat output.txt
+
+# Pipes
+ls | wc -l
+cat fruits.txt | sort
+cat students.txt | grep "CSE"
+grep "CSE" students.txt | wc -l
+
+# Multiple pipes
+cat fruits.txt | sort -u | head -n 3
+
+# Pipes with output redirection
+cat students.txt | grep "CSE" > cse_students.txt
+cat cse_students.txt
+
+# Pipes with append redirection
+cat students.txt | grep "AIML" >> cse_students.txt
+cat cse_students.txt
+
