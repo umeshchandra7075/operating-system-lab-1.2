@@ -1,10 +1,9 @@
 
 
-File Permissions, Process Commands and Shell Scripting
+Linux Commands and File System Navigation
 Tasks:
-1. Inspect and change file permissions and ownership using ls -l, chmod (symbolic and octal), chown and umask, and explain the effect on read, write and execute access.
 
-2. Monitor and control processes using ps, top, kill, jobs, bg and fg, and write a shell script that uses variables, conditions and loops to automate a file-management task.
+2. Use miscellaneous commands (date, cal, who, whoami, echo, clear, history, wc, sort, grep, find) and redirect their output to files using >, >> and pipes.
 
 -------------------------------------------------------------------------------------------------------------------
 
